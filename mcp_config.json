@@ -1,0 +1,10 @@
+{
+    "mcpServers": {
+        "nl2sql-postgres": {
+            "command": "python",
+            "args": [
+                "D:\\NL2SQL+MCP\\mcp_server.py"
+            ]
+        }
+    }
+}
